@@ -1,14 +1,49 @@
-baseURL = '/'
+baseURL = 'https://dferrand.github.io/theiblog/'
 languageCode = 'en-us'
 title = 'The i blog'
 theme = 'terminal'
+enableRobotsTXT = true
+
+[pagination]
+  pagerSize = 8
 
 [params]
-  fullWidthTheme = true
+  contentTypeName = "posts"
+  fullWidthTheme = false
+  showMenuItems = 4
+  centerTheme = true
 
-[languages]
-  [languages.en]
-  creator = "Damien Ferrand"
+[languages.en]
   title = "The i blog"
+  [languages.en.params]
+    subtitle = "IBM i, Power Systems and the architecture beneath."
+    owner = "Damien Ferrand"
+    keywords = "IBM i, AS/400, Power Systems, RPG, Db2"
+    menuMore = "More"
+    readMore = "Read article"
+    readOtherPosts = "More articles"
+    newerPosts = "Newer posts"
+    olderPosts = "Older posts"
   [languages.en.params.logo]
     logoText = "The i blog"
+    logoHomeLink = "/theiblog/"
+  [[languages.en.menu.main]]
+    identifier = "posts"
+    name = "Articles"
+    pageRef = "/posts"
+    weight = 10
+  [[languages.en.menu.main]]
+    identifier = "tags"
+    name = "Topics"
+    pageRef = "/tags"
+    weight = 20
+  [[languages.en.menu.main]]
+    identifier = "about"
+    name = "About"
+    pageRef = "/about"
+    weight = 30
+  [[languages.en.menu.main]]
+    identifier = "rss"
+    name = "RSS"
+    url = "/theiblog/index.xml"
+    weight = 40

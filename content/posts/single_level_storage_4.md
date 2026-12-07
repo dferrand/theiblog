@@ -16,9 +16,9 @@ hideComments = false
 ## Introduction
 
 This is the fourth part of a series about single level storage on IBM i:
-* [Part 1](/posts/single_level_storage_1/)
-* [Part 2](/posts/single_level_storage_2/)
-* [Part 3](/posts/single_level_storage_3/)
+* [Part 1](../single_level_storage_1/)
+* [Part 2](../single_level_storage_2/)
+* [Part 3](../single_level_storage_3/)
 
 In this fourth part, we will look at how pointer tagging works to provide security and isolation in a single level storage system.
 

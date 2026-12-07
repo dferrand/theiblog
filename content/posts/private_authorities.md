@@ -27,7 +27,7 @@ Since private authorities are stored with user profiles rather than objects, the
 
 ### Backup and restore complexity
 
-Private authorities complicate backup and restore processes. During a system recovery, private authorities must be restored separately after user profiles and objects have been restored, adding time and complexity to the process (see this [post](https://thei.blog/posts/why_rstaut/)). On a system with many privates authorities, the RSTAUT command can run for hours.
+Private authorities complicate backup and restore processes. During a system recovery, private authorities must be restored separately after user profiles and objects have been restored, adding time and complexity to the process (see this [post](../why_rstaut/)). On a system with many privates authorities, the RSTAUT command can run for hours.
 
 ### Management overhead
 

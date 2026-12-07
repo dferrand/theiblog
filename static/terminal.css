@@ -1,5 +1,20 @@
 :root {
-  --background: #000000;
-  --foreground: #4eee85;
-  --accent: #4eee85;
+  --background: #0b100e;
+  --foreground: #d7e6dc;
+  --accent: #65e69a;
 }
+body { line-height: 1.7; }
+.container { max-width: 1040px; padding: clamp(16px, 4vw, 48px); border: 0; }
+.header { margin-bottom: 2rem; }
+.logo { font-weight: 700; letter-spacing: .04em; }
+.post { padding: 1.5rem 0; }
+.post.on-list { border-bottom: 1px solid #294136; }
+.post-title { line-height: 1.25; overflow-wrap: anywhere; }
+.post-content { max-width: 78ch; }
+.post-content p, .post-content li { line-height: 1.8; }
+.post-meta, .post-tags { color: #a1b7aa; }
+.post-content a { text-underline-offset: .2em; }
+pre { overflow-x: auto; border: 1px solid #294136; border-radius: 6px; }
+img { max-width: 100%; height: auto; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+@media (max-width: 600px) { .post-title { font-size: 1.45rem; } .container { padding: 16px; } }
