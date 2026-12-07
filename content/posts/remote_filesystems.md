@@ -13,7 +13,7 @@ readingTime = true
 hideComments = false
 +++
 
-Beside the [local filesystems](/posts/filesystems), IBM i supports several
+Beside the [local filesystems](../filesystems/), IBM i supports several
 remote filesystems allowing access to files not residing on the logical
 partition.
 

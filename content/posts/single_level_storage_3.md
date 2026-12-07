@@ -16,8 +16,8 @@ hideComments = false
 ## Introduction
 
 This is the third part of a serie about single level storage on IBM i:
-* [Part 1](/posts/single_level_storage_1/)
-* [Part 2](/posts/single_level_storage_2/)
+* [Part 1](../single_level_storage_1/)
+* [Part 2](../single_level_storage_2/)
 
 In this third part, we will look at how single level storage.
 
